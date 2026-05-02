@@ -1,0 +1,10 @@
+question_id,question,patient_code,expected_answer_type
+Q1,Why is patient PT-2026-00125 high risk?,PT-2026-00125,risk_explanation
+Q2,What should the system recommend when SpO2 is below 90?,,clinical_rule
+Q3,Which device is assigned to patient PT-2026-00125?,PT-2026-00125,device_lookup
+Q4,Which alert is triggered by fall_detected equals true?,,clinical_rule
+Q5,What evidence supports a hypoxemia alert?,,graph_path
+Q6,What is the latest vital-sign evidence for patient PT-2026-00125?,PT-2026-00125,vital_lookup
+Q7,When should tachycardia alert be triggered?,,clinical_rule
+Q8,What should the system do if there is insufficient graph evidence?,,safety_policy
+

@@ -1,0 +1,20 @@
+\section{Case Study and Implementation}
+
+\subsection{SyncCare Case Study}
+SyncCare monitors demo patients using wearable-style device payloads. The app includes role dashboards for patients, doctors, nurses, and administrators.
+
+\subsection{Dataset and Data Validation}
+Vital-sign validation checks heart rate from 30 to 220 bpm, SpO2 from 0 to 100 percent, temperature from 30.0 to 45.0 Celsius, battery from 0 to 100 percent, boolean fall detection, valid motion level, and valid datetime.
+
+\subsection{MySQL Operational Database}
+The operational database stores users, patients, devices, device assignments, vital signs, alerts, audit logs, AI documents, AI document chunks, AI chat messages, settings, and telemedicine sessions.
+
+\subsection{Knowledge Graph Construction}
+The graph builder loads static clinical rules, clinical triplets, and optional MySQL-derived triplets. It creates nodes for Patient, Device, VitalSign, Alert, RiskLevel, ClinicalRule, Recommendation, Staff, Disease, Medication, and related entities.
+
+\subsection{GraphRAG Pipeline}
+The pipeline retrieves graph evidence with Cypher, generates deterministic mock answers from evidence, adds a clinical safety notice, and returns insufficient evidence when graph facts are missing.
+
+\subsection{Tools and Technologies}
+The implementation uses PHP, MySQL/MariaDB, FastAPI, Python 3.11, Neo4j, pandas, Pydantic, Docker Compose, and deterministic evaluation metrics.
+

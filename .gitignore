@@ -1,0 +1,15 @@
+/storage/logs/*
+/storage/cache/*
+!/storage/logs/.gitkeep
+!/storage/cache/.gitkeep
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+graphrag/evaluation_results.json
+graphrag/evaluation_results.csv
+graphrag/data/generated_patient_triplets.csv

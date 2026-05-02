@@ -1,0 +1,17 @@
+\section{Methodology}
+
+\subsection{Double Diamond}
+The work follows a Double Diamond pattern: discover current SyncCare limitations, define GraphRAG/CDSS requirements, develop a separate intelligence layer, and deliver an evaluated demo.
+
+\subsection{Gap Analysis}
+The gap analysis identified fragmented MySQL clinical data, keyword AI limitations, lack of graph evidence, and missing evaluation metrics.
+
+\subsection{Service Blueprint}
+The service blueprint maps patient action, front-stage dashboards, back-stage validation and alerting, support databases, and AI/CDSS graph retrieval.
+
+\subsection{BPMN}
+The BPMN process describes abnormal vital-sign handling: receive data, validate, save, update the graph, evaluate abnormal thresholds, create alerts, query GraphRAG evidence, and notify staff.
+
+\subsection{System Architecture}
+The architecture keeps the PHP app as the operational system and adds FastAPI plus Neo4j as an adjacent intelligence layer. The PHP adapter calls the GraphRAG API server-side.
+

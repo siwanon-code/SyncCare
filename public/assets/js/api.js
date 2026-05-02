@@ -1,0 +1,6 @@
+async function apiGet(url){try{const r=await fetch(url,{credentials:'same-origin'});return await r.json()}catch(e){return{success:false,message:'Cannot connect to API'}}}
+async function apiPost(url,data){try{const h={'Content-Type':'application/json'};if(window.SyncCareCsrfToken)h['X-CSRF-TOKEN']=window.SyncCareCsrfToken;const r=await fetch(url,{method:'POST',credentials:'same-origin',headers:h,body:JSON.stringify(data)});return await r.json()}catch(e){return{success:false,message:'Cannot connect to API'}}}
+function showToast(message,type='primary'){const c=document.getElementById('toastContainer');if(!c){alert(message);return}const id='t'+Date.now();c.insertAdjacentHTML('beforeend',`<div id="${id}" class="toast align-items-center text-bg-${type} border-0" role="alert"><div class="d-flex"><div class="toast-body"></div><button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button></div></div>`);const el=document.getElementById(id);el.querySelector('.toast-body').textContent=String(message??'');new bootstrap.Toast(el,{delay:3200}).show()}
+function esc(v){return String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]))}
+function fmtTime(v){return v?new Date(v.replace(' ','T')).toLocaleString(): '--'}
+function riskClass(v){return v==='red'?'red':v==='yellow'?'yellow':'green'}

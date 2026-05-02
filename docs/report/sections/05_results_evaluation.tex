@@ -1,0 +1,29 @@
+\section{Results and Evaluation}
+
+\subsection{Metrics}
+Accuracy is computed as correct questions divided by total questions. Precision is $TP/(TP+FP)$. Recall is $TP/(TP+FN)$. F1 is $2PR/(P+R)$. Token overlap is overlapping answer tokens divided by ground-truth tokens. Hallucination rate is the proportion of answers containing unsupported claims.
+
+\subsection{Evaluation Dataset}
+The evaluation dataset contains eight questions covering risk explanation, rule lookup, device lookup, graph path support, latest vital lookup, tachycardia trigger, and insufficient-evidence safety.
+
+\subsection{Vanilla RAG vs GraphRAG Results}
+The project writes evaluation outputs to \texttt{graphrag/evaluation\_results.json} and \texttt{graphrag/evaluation\_results.csv}. Table~\ref{tab:results} shows the intended reporting format.
+
+\begin{table}[htbp]
+\caption{Vanilla RAG vs GraphRAG Evaluation}
+\begin{center}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+Method & Acc. & Prec. & Rec. & F1 & Overlap & Halluc.\\
+\hline
+Vanilla RAG & TBD & TBD & TBD & TBD & TBD & TBD\\
+GraphRAG & TBD & TBD & TBD & TBD & TBD & TBD\\
+\hline
+\end{tabular}
+\label{tab:results}
+\end{center}
+\end{table}
+
+\subsection{Safety and Hallucination}
+GraphRAG answers include evidence facts and the notice: ``Clinical decision support only. Not a definitive diagnosis or treatment order.'' Unsupported questions return insufficient evidence rather than treatment orders.
+

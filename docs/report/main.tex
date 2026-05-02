@@ -1,0 +1,44 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{url}
+
+% If Thai text is added later, compile with XeLaTeX and configure an appropriate Thai font package.
+
+\begin{document}
+
+\title{SyncCare GraphRAG: A Knowledge Graph Clinical Decision Support Layer for Remote Patient Monitoring}
+
+\author{\IEEEauthorblockN{Siwanon Khamchana}
+\IEEEauthorblockA{\textit{MN637 Software Development and Applications}\\
+SyncCare FinalExam Project\\
+Email: student@example.com}}
+
+\maketitle
+
+\begin{abstract}
+This paper presents an extension of SyncCare, a PHP/MySQL remote patient monitoring system, into a clinical decision support prototype using GraphRAG and a Neo4j knowledge graph. The proposed layer transforms validated patient, device, vital-sign, alert, risk, and clinical-rule data into graph evidence that can be retrieved by a FastAPI service and surfaced in the existing PHP application. The system compares Vanilla RAG against GraphRAG using deterministic metrics and applies clinical AI safety constraints.
+\end{abstract}
+
+\begin{IEEEkeywords}
+GraphRAG, Neo4j, clinical decision support, remote patient monitoring, knowledge graph, RAG
+\end{IEEEkeywords}
+
+\input{sections/01_introduction}
+\input{sections/02_background_related_work}
+\input{sections/03_methodology}
+\input{sections/04_case_study_implementation}
+\input{sections/05_results_evaluation}
+\input{sections/06_conclusion_future_work}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}
+

@@ -1,0 +1,10 @@
+question_id,ground_truth_answer
+Q1,Patient PT-2026-00125 is high risk because graph evidence includes red risk level, SpO2 88 below 90 triggering hypoxemia_alert, heart rate 125 above 120 triggering tachycardia_alert, and SyncCare Watch recorded the vital sign.
+Q2,When SpO2 is below 90 the RULE_SPO2_LOW clinical rule triggers hypoxemia_alert with critical severity and recommends immediate clinical assessment.
+Q3,Patient PT-2026-00125 is assigned to SyncCare Watch with MAC address A4:B1:C2:D3:E4:F5.
+Q4,fall_detected equals true triggers RULE_FALL and the fall_emergency_alert with critical severity.
+Q5,Hypoxemia alert is supported by the graph path ClinicalRule RULE_SPO2_LOW evaluates SpO2 below 90, triggers hypoxemia_alert, and recommends clinical assessment.
+Q6,The latest vital-sign evidence for PT-2026-00125 includes heart_rate 125, SpO2 88, temperature 37.2, fall_detected false, and the recorded timestamp.
+Q7,Tachycardia alert should be triggered when heart_rate is greater than 120 according to RULE_HR_HIGH.
+Q8,If graph evidence is insufficient, SyncCare must answer insufficient evidence, include the clinical decision support notice, and avoid definitive treatment orders.
+

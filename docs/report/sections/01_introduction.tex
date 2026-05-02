@@ -1,0 +1,17 @@
+\section{Introduction}
+
+\subsection{Problem Statement}
+Remote patient monitoring systems collect frequent vital-sign observations, but operational records alone do not always explain why a patient is classified as high risk. SyncCare originally stored patients, devices, vital signs, alerts, audit logs, telemedicine sessions, and AI document chunks in MySQL. The existing AI assistant was primarily keyword based and did not provide graph evidence.
+
+\subsection{Clinical Need}
+Doctors and nurses need fast, traceable answers such as why a patient is high risk, which rule triggered an alert, and which device recorded the latest abnormal vital sign. A CDSS must support review without replacing professional judgment.
+
+\subsection{Why Vanilla RAG is Insufficient}
+Vanilla RAG retrieves text chunks but does not natively traverse relationships between patients, devices, vitals, alerts, and clinical rules. This limits patient-specific reasoning and evidence traceability.
+
+\subsection{Why GraphRAG is Needed}
+GraphRAG combines graph retrieval with answer generation. For SyncCare, it can retrieve paths such as Patient to VitalSign to ClinicalRule to Alert to Recommendation, producing more grounded explanations.
+
+\subsection{Research Objective}
+The objective is to add a separate GraphRAG/CDSS backend to SyncCare without rewriting the PHP/MySQL application, then evaluate Vanilla RAG and GraphRAG using accuracy, precision, recall, F1, token overlap, and hallucination rate.
+

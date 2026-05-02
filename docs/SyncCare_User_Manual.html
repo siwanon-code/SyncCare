@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <title>คู่มือการใช้งานระบบ SyncCare</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 16mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: #172033;
+      font-family: Tahoma, "Noto Sans Thai", "Leelawadee UI", Arial, sans-serif;
+      font-size: 13px;
+      line-height: 1.62;
+      background: #ffffff;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0 0 8px;
+      color: #0f172a;
+      line-height: 1.28;
+      page-break-after: avoid;
+    }
+
+    h1 {
+      font-size: 32px;
+    }
+
+    h2 {
+      margin-top: 28px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #d9e6f2;
+      font-size: 21px;
+    }
+
+    h3 {
+      margin-top: 18px;
+      font-size: 16px;
+    }
+
+    p {
+      margin: 0 0 8px;
+    }
+
+    ul,
+    ol {
+      margin: 6px 0 12px 22px;
+      padding: 0;
+    }
+
+    li {
+      margin: 3px 0;
+    }
+
+    table {
+      width: 100%;
+      margin: 10px 0 16px;
+      border-collapse: collapse;
+      page-break-inside: avoid;
+    }
+
+    th,
+    td {
+      padding: 8px 9px;
+      border: 1px solid #cfd9e5;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      color: #0f172a;
+      background: #eef6ff;
+      font-weight: 700;
+    }
+
+    code {
+      padding: 1px 4px;
+      border-radius: 4px;
+      color: #0f172a;
+      background: #eef2f7;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 12px;
+    }
+
+    .cover {
+      display: flex;
+      min-height: 250mm;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 42px;
+      color: #0f67a8;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .brand-mark {
+      display: inline-grid;
+      width: 38px;
+      height: 38px;
+      place-items: center;
+      border-radius: 9px;
+      color: #ffffff;
+      background: #0f67a8;
+      font-size: 22px;
+    }
+
+    .subtitle {
+      margin-top: 12px;
+      max-width: 560px;
+      color: #475569;
+      font-size: 17px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 34px;
+    }
+
+    .meta-card,
+    .note,
+    .warning,
+    .workflow,
+    .toc {
+      padding: 12px 14px;
+      border: 1px solid #d6e0eb;
+      border-radius: 8px;
+      background: #f8fbff;
+      page-break-inside: avoid;
+    }
+
+    .meta-card strong,
+    .note strong,
+    .warning strong {
+      display: block;
+      margin-bottom: 3px;
+      color: #0f172a;
+    }
+
+    .warning {
+      border-color: #f1c27d;
+      background: #fff7e8;
+    }
+
+    .muted {
+      color: #64748b;
+    }
+
+    .section {
+      page-break-inside: auto;
+    }
+
+    .page-break {
+      page-break-before: always;
+    }
+
+    .toc ol {
+      columns: 2;
+      margin-bottom: 0;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 1px 8px;
+      border-radius: 999px;
+      color: #0f172a;
+      background: #e2edf7;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .role-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin: 10px 0 16px;
+    }
+
+    .role-card {
+      padding: 12px 14px;
+      border: 1px solid #d6e0eb;
+      border-radius: 8px;
+      background: #ffffff;
+      page-break-inside: avoid;
+    }
+
+    .role-card h3 {
+      margin-top: 0;
+    }
+
+    .workflow h3 {
+      margin-top: 0;
+    }
+
+    .footer-note {
+      margin-top: 24px;
+      padding-top: 10px;
+      border-top: 1px solid #d6e0eb;
+      color: #64748b;
+      font-size: 11px;
+    }
+  </style>
+</head>
+<body>
+  <section class="cover">
+    <div>
+      <div class="brand"><span class="brand-mark">+</span><span>SyncCare Watch</span></div>
+      <h1>คู่มือการใช้งานระบบ SyncCare</h1>
+      <p class="subtitle">ระบบติดตามสุขภาพจาก Smart Watch พร้อมแดชบอร์ดตามบทบาท, แจ้งเตือนสุขภาพ, รายงานสัญญาณชีพ, Telemedicine และ AI/CDSS เพื่อสนับสนุนการดูแลผู้ป่วยทางไกล</p>
+      <div class="meta-grid">
+        <div class="meta-card">
+          <strong>เวอร์ชันเอกสาร</strong>
+          <span>1.0.0</span>
+        </div>
+        <div class="meta-card">
+          <strong>วันที่จัดทำ</strong>
+          <span>2 พฤษภาคม 2569</span>
+        </div>
+        <div class="meta-card">
+          <strong>ระบบที่ครอบคลุม</strong>
+          <span>SyncCare บน XAMPP / PHP / MySQL</span>
+        </div>
+        <div class="meta-card">
+          <strong>กลุ่มผู้ใช้งาน</strong>
+          <span>Admin, Doctor, Nurse, Patient</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="warning">
+        <strong>ข้อควรทราบสำคัญ</strong>
+        ระบบนี้เป็น MVP/prototype สำหรับการเรียนรู้และทดสอบ ไม่ใช่อุปกรณ์แพทย์สำหรับใช้งานจริง และคำตอบจาก AI/CDSS เป็นเพียงข้อมูลสนับสนุนการตัดสินใจ ไม่ใช่การวินิจฉัยหรือคำสั่งรักษา
+      </div>
+      <p class="footer-note">เอกสารนี้จัดทำจากโครงสร้างระบบและหน้าจอในโปรเจกต์ SyncCare ณ วันที่ 2 พฤษภาคม 2569</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>สารบัญ</h2>
+    <div class="toc">
+      <ol>
+        <li>ภาพรวมระบบ</li>
+        <li>การเข้าใช้งานและบัญชีทดสอบ</li>
+        <li>บทบาทและสิทธิ์ผู้ใช้</li>
+        <li>ส่วนประกอบหน้าจอหลัก</li>
+        <li>คู่มือสำหรับผู้ป่วย</li>
+        <li>คู่มือสำหรับพยาบาล</li>
+        <li>คู่มือสำหรับแพทย์</li>
+        <li>คู่มือสำหรับผู้ดูแลระบบ</li>
+        <li>รายงาน, แจ้งเตือน และ Telemedicine</li>
+        <li>AI Chat และ GraphRAG CDSS</li>
+        <li>การดูแลข้อมูลและข้อควรระวัง</li>
+        <li>การแก้ปัญหาเบื้องต้น</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>1. ภาพรวมระบบ</h2>
+    <p>SyncCare เป็นเว็บแอปสำหรับติดตามสุขภาพผู้ป่วยผ่าน Smart Watch โดยระบบรับข้อมูลสัญญาณชีพจากอุปกรณ์ เช่น อัตราการเต้นหัวใจ, SpO2, อุณหภูมิ, แบตเตอรี่, การเคลื่อนไหว และการตรวจจับการล้ม แล้วแสดงผลแบบ dashboard ให้ผู้ใช้แต่ละบทบาทเห็นข้อมูลตามสิทธิ์ของตนเอง</p>
+    <p>ระบบทำงานร่วมกับ PHP session และ role-based access control เพื่อแยกข้อมูลของผู้ป่วย, แพทย์, พยาบาล และผู้ดูแลระบบ รวมถึงมีฟังก์ชันรายงาน, บันทึกโน้ต, audit log, วิดีโอคอลผ่าน WebRTC และ AI สำหรับถามตอบจากข้อมูลในระบบ</p>
+
+    <h3>ความสามารถหลัก</h3>
+    <ul>
+      <li>Dashboard แยกตามบทบาท: Patient, Nurse, Doctor และ Admin</li>
+      <li>ติดตามค่า vital signs และกราฟแนวโน้มแบบอัปเดตต่อเนื่อง</li>
+      <li>จัดการผู้ป่วย, แพทย์, พยาบาล, ผู้ใช้ และทีมดูแล</li>
+      <li>ลงทะเบียนและมอบหมาย Smart Watch ให้ผู้ป่วย</li>
+      <li>จัดการแจ้งเตือนสุขภาพและสถานะความเสี่ยง</li>
+      <li>สร้างรายงาน vital history พร้อมสรุปค่าเฉลี่ยและช่วงเวลา</li>
+      <li>Telemedicine สำหรับนัดหมายและเข้าห้องวิดีโอคอล</li>
+      <li>AI Chat Widget และหน้า GraphRAG CDSS สำหรับผู้ใช้ที่มีสิทธิ์</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>2. การเข้าใช้งานและบัญชีทดสอบ</h2>
+    <h3>ขั้นตอนเปิดระบบ</h3>
+    <ol>
+      <li>เปิด XAMPP Control Panel และเริ่มบริการ Apache กับ MySQL</li>
+      <li>เปิดเว็บเบราว์เซอร์แล้วไปที่ <code>http://localhost/SyncCare</code></li>
+      <li>หากระบบยังไม่มีฐานข้อมูล ให้ import <code>database/sql/synccare_db.sql</code> และ <code>database/sql/seed.sql</code> ผ่าน phpMyAdmin ก่อน</li>
+      <li>เข้าสู่ระบบด้วยบัญชีทดสอบตามบทบาทที่ต้องการ</li>
+    </ol>
+
+    <h3>บัญชีทดสอบ</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>บทบาท</th>
+          <th>Email</th>
+          <th>Password</th>
+          <th>เหมาะสำหรับทดสอบ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Admin</td>
+          <td><code>admin@synccare.local</code></td>
+          <td><code>admin123</code></td>
+          <td>จัดการผู้ใช้, อุปกรณ์, ตั้งค่าระบบ, audit log และ AI knowledge</td>
+        </tr>
+        <tr>
+          <td>Doctor</td>
+          <td><code>doctor@synccare.local</code></td>
+          <td><code>doctor123</code></td>
+          <td>ดูผู้ป่วยที่รับผิดชอบ, รายงาน, แจ้งเตือน, clinical notes และ CDSS</td>
+        </tr>
+        <tr>
+          <td>Nurse</td>
+          <td><code>nurse@synccare.local</code></td>
+          <td><code>nurse123</code></td>
+          <td>ติดตามผู้ป่วย, live monitoring, alerts, notes และ telemedicine</td>
+        </tr>
+        <tr>
+          <td>Patient</td>
+          <td><code>patient@synccare.local</code></td>
+          <td><code>patient123</code></td>
+          <td>ดูข้อมูลสุขภาพของตนเอง, alerts, reports และ telemedicine</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="note">
+      <strong>การออกจากระบบ</strong>
+      คลิกเมนู <span class="pill">Logout</span> ที่ sidebar หรือ mobile navigation เพื่อจบ session การใช้งาน
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>3. บทบาทและสิทธิ์ผู้ใช้</h2>
+    <div class="role-grid">
+      <div class="role-card">
+        <h3>Patient</h3>
+        <p>เห็นข้อมูลสุขภาพเฉพาะของตนเอง เช่น dashboard, vital history, alerts, reports, telemedicine และ profile</p>
+      </div>
+      <div class="role-card">
+        <h3>Nurse</h3>
+        <p>เห็นผู้ป่วยที่ได้รับมอบหมาย ดู live monitoring, alerts, reports, notes, telemedicine และ GraphRAG CDSS</p>
+      </div>
+      <div class="role-card">
+        <h3>Doctor</h3>
+        <p>เห็นผู้ป่วยที่รับผิดชอบ ตรวจ medical alerts, reports, risk assessment, clinical notes, telemedicine และ CDSS</p>
+      </div>
+      <div class="role-card">
+        <h3>Admin</h3>
+        <p>จัดการผู้ใช้ ผู้ป่วย แพทย์ พยาบาล อุปกรณ์ การมอบหมายทีมดูแล audit logs, AI knowledge และ system settings</p>
+      </div>
+    </div>
+    <p>ถึงแม้เมนูใน sidebar จะแตกต่างกันตามบทบาท ระบบยังตรวจสิทธิ์ซ้ำที่ฝั่ง backend ทุกหน้าและทุก API เพื่อป้องกันการเข้าถึงข้อมูลนอกขอบเขต</p>
+  </section>
+
+  <section class="section page-break">
+    <h2>4. ส่วนประกอบหน้าจอหลัก</h2>
+    <h3>Sidebar</h3>
+    <p>เมนูด้านซ้ายใช้สำหรับเปลี่ยนหน้าทำงาน เช่น Dashboard, Patients, Alerts, Reports, Telemedicine, Settings และ Logout โดยเมนูที่เห็นจะขึ้นกับบทบาทของผู้ใช้</p>
+
+    <h3>Topbar</h3>
+    <p>แถบบนแสดงชื่อหน้าปัจจุบัน ช่องค้นหา ปุ่มแจ้งเตือน และข้อมูลผู้ใช้ที่ login อยู่ เช่น ชื่อและบทบาท</p>
+
+    <h3>Dashboard Cards</h3>
+    <p>หน้าหลักจะแสดงสรุปข้อมูลสำคัญ เช่น ผู้ป่วยหลัก, Smart Watch, Risk Status, vital cards, trend charts, alerts และ telemedicine/audit ล่าสุด</p>
+
+    <h3>AI Chat Widget</h3>
+    <p>หลัง login ระบบจะแสดง widget ถามตอบมุมขวาล่างของหน้าจอ ผู้ใช้สามารถถามข้อมูลทั่วไปจากข้อมูลในระบบตามสิทธิ์ของตนเองได้</p>
+  </section>
+
+  <section class="section">
+    <h2>5. คู่มือสำหรับผู้ป่วย</h2>
+    <div class="workflow">
+      <h3>ดูข้อมูลสุขภาพของตนเอง</h3>
+      <ol>
+        <li>เข้าสู่ระบบด้วยบัญชี Patient</li>
+        <li>เปิดเมนู <span class="pill">My Dashboard</span> เพื่อดูภาพรวมสุขภาพ</li>
+        <li>ดูค่า Heart Rate, SpO2, Temperature, Battery, Motion และสถานะความเสี่ยง</li>
+        <li>เปิดเมนู <span class="pill">My Health Data</span> เพื่อดูรายละเอียดเพิ่มเติมของข้อมูลสุขภาพ</li>
+      </ol>
+    </div>
+
+    <div class="workflow">
+      <h3>ดูแจ้งเตือนและรายงาน</h3>
+      <ol>
+        <li>เปิด <span class="pill">My Alerts</span> เพื่อดูรายการแจ้งเตือนที่เกี่ยวข้องกับตนเอง</li>
+        <li>เปิด <span class="pill">My Reports</span> เพื่อดูประวัติ vital signs ตามช่วงวันที่</li>
+        <li>ใช้ช่วงเวลา 24H, 7D หรือ 30D เพื่อดูแนวโน้มอย่างรวดเร็ว</li>
+        <li>หากต้องการเก็บรายงาน ให้ใช้ปุ่ม Print ในหน้ารายงาน</li>
+      </ol>
+    </div>
+
+    <div class="workflow">
+      <h3>เข้าร่วม Telemedicine</h3>
+      <ol>
+        <li>เปิดเมนู <span class="pill">My Telemedicine</span></li>
+        <li>เลือก session ที่ทีมดูแลสร้างไว้ แล้วคลิก <span class="pill">Open Room</span></li>
+        <li>อนุญาตการใช้งานกล้องและไมโครโฟนในเบราว์เซอร์</li>
+        <li>รอแพทย์หรือทีมดูแลเข้าห้องเดียวกันเพื่อเริ่มวิดีโอคอล</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>6. คู่มือสำหรับพยาบาล</h2>
+    <h3>เมนูหลักของ Nurse</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>เมนู</th>
+          <th>การใช้งาน</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Nurse Dashboard</td>
+          <td>ดูภาพรวมผู้ป่วยที่ได้รับมอบหมาย ค่า vital signs, ความเสี่ยง และแจ้งเตือนล่าสุด</td>
+        </tr>
+        <tr>
+          <td>Assigned Patients</td>
+          <td>ค้นหาและเปิดรายละเอียดผู้ป่วยที่อยู่ในความรับผิดชอบ</td>
+        </tr>
+        <tr>
+          <td>Live Monitoring</td>
+          <td>ติดตามค่าจาก Smart Watch แบบต่อเนื่อง</td>
+        </tr>
+        <tr>
+          <td>Alerts</td>
+          <td>กรอง alert ตาม status/severity และจัดการรายการที่ต้องติดตาม</td>
+        </tr>
+        <tr>
+          <td>Monitoring Notes</td>
+          <td>บันทึกโน้ตการติดตาม เช่น อาการ, การติดต่อ, ข้อสังเกต หรือแผนติดตามต่อ</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="workflow">
+      <h3>บันทึก Monitoring Notes</h3>
+      <ol>
+        <li>เปิดเมนู <span class="pill">Monitoring Notes</span></li>
+        <li>เลือกผู้ป่วยจากรายการ</li>
+        <li>เลือกประเภท note และพิมพ์รายละเอียด</li>
+        <li>กดบันทึก ระบบจะแสดง note ใหม่ในรายการของผู้ป่วย</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section page-break">
+    <h2>7. คู่มือสำหรับแพทย์</h2>
+    <h3>เมนูหลักของ Doctor</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>เมนู</th>
+          <th>การใช้งาน</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Doctor Dashboard</td>
+          <td>ดูภาพรวมผู้ป่วย ความเสี่ยง แนวโน้ม vital signs และรายการที่ต้องตรวจทาน</td>
+        </tr>
+        <tr>
+          <td>My Patients</td>
+          <td>เปิดรายละเอียดผู้ป่วยที่รับผิดชอบ และดูข้อมูลล่าสุดจาก Smart Watch</td>
+        </tr>
+        <tr>
+          <td>Medical Alerts</td>
+          <td>ตรวจแจ้งเตือนที่สำคัญตาม severity และสถานะการดำเนินการ</td>
+        </tr>
+        <tr>
+          <td>Reports / Risk Assessment</td>
+          <td>ดูรายงาน vital history, trend chart, summary cards และ insight เบื้องต้น</td>
+        </tr>
+        <tr>
+          <td>Clinical Notes</td>
+          <td>เพิ่มโน้ตทางคลินิกหรือข้อสังเกตในการดูแลผู้ป่วย</td>
+        </tr>
+        <tr>
+          <td>GraphRAG CDSS</td>
+          <td>ถามคำถามเพื่อดูคำตอบประกอบหลักฐานจาก graph evidence ในโหมดสนับสนุนการตัดสินใจ</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="workflow">
+      <h3>ตรวจรายงานผู้ป่วย</h3>
+      <ol>
+        <li>เปิดเมนู <span class="pill">Reports</span></li>
+        <li>เลือกผู้ป่วยและช่วงวันที่ที่ต้องการ</li>
+        <li>กด <span class="pill">Generate</span> เพื่อโหลดรายงาน</li>
+        <li>อ่านค่าเฉลี่ย, ช่วงค่าสูงสุด/ต่ำสุด, จำนวน warning และกราฟแนวโน้ม</li>
+        <li>ใช้รายงานร่วมกับการประเมินทางคลินิก ไม่ใช้เป็นคำวินิจฉัยอัตโนมัติ</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>8. คู่มือสำหรับผู้ดูแลระบบ</h2>
+    <h3>เมนูหลักของ Admin</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>เมนู</th>
+          <th>การใช้งาน</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Admin Dashboard</td>
+          <td>ดูภาพรวมระบบ จำนวนผู้ใช้ ผู้ป่วย อุปกรณ์ alerts และกิจกรรมล่าสุด</td>
+        </tr>
+        <tr>
+          <td>Users</td>
+          <td>ดูรายชื่อผู้ใช้ทั้งหมด กรองตาม role/status, reset password และ deactivate account</td>
+        </tr>
+        <tr>
+          <td>Patients</td>
+          <td>เพิ่ม/แก้ไขผู้ป่วย และมอบหมายแพทย์/พยาบาลประจำผู้ป่วย</td>
+        </tr>
+        <tr>
+          <td>Doctors / Nurses</td>
+          <td>เพิ่มและแก้ไขข้อมูลบุคลากร รวมถึงรหัสพนักงานและข้อมูลใบประกอบวิชาชีพ</td>
+        </tr>
+        <tr>
+          <td>Devices</td>
+          <td>ดูรายการ Smart Watch, MAC address, status, battery, last seen และผู้ป่วยที่ผูกอยู่</td>
+        </tr>
+        <tr>
+          <td>Audit Logs</td>
+          <td>ตรวจประวัติการทำงานของระบบ เช่น login/logout, user changes, device actions, alert actions และ settings</td>
+        </tr>
+        <tr>
+          <td>AI Knowledge</td>
+          <td>อัปโหลดเอกสาร PDF/TXT ให้ AI ใช้อ้างอิง และตั้งค่า Hugging Face model/token</td>
+        </tr>
+        <tr>
+          <td>System Settings</td>
+          <td>จัดการค่าระบบและ profile ของผู้ดูแลระบบ</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="workflow">
+      <h3>เพิ่มผู้ป่วยใหม่</h3>
+      <ol>
+        <li>เปิดเมนู <span class="pill">Patients</span> แล้วกด <span class="pill">Add Patient</span></li>
+        <li>กรอกข้อมูลบัญชี เช่น email, password, ชื่อ, เบอร์โทร และสถานะ</li>
+        <li>กรอกข้อมูลผู้ป่วย เช่น patient code, เพศ, วันเกิด, ที่อยู่ และระดับความเสี่ยงเริ่มต้น</li>
+        <li>เลือกแพทย์และพยาบาลที่รับผิดชอบ หากมีข้อมูลพร้อมแล้ว</li>
+        <li>บันทึก ระบบจะสร้างบัญชีผู้ป่วยและข้อมูล profile ที่เกี่ยวข้อง</li>
+      </ol>
+    </div>
+
+    <div class="workflow">
+      <h3>มอบหมาย Smart Watch ให้ผู้ป่วย</h3>
+      <ol>
+        <li>ตรวจสอบว่าอุปกรณ์ลงทะเบียนแล้วในเมนู <span class="pill">Devices</span></li>
+        <li>เปิดหน้า assign device จาก quick action หรือเมนูอุปกรณ์</li>
+        <li>เลือกอุปกรณ์และผู้ป่วยที่ต้องการผูก</li>
+        <li>กดบันทึก เมื่อสำเร็จ status ของอุปกรณ์จะแสดงเป็น assigned</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section page-break">
+    <h2>9. รายงาน, แจ้งเตือน และ Telemedicine</h2>
+    <h3>Reports</h3>
+    <p>หน้า Reports ใช้ดูประวัติ vital signs ตามผู้ป่วยและช่วงวันที่ ระบบแสดง summary cards เช่น Avg Heart Rate, Avg SpO2, Avg Temperature, Avg Battery และจำนวน warning พร้อมกราฟ Vital Trends และตาราง Vital History Log</p>
+    <ul>
+      <li>ใช้ปุ่ม 24H, 7D, 30D เพื่อเลือกช่วงเวลาอย่างรวดเร็ว</li>
+      <li>กด Generate เพื่อโหลดข้อมูลตามตัวกรอง</li>
+      <li>กด Print เพื่อพิมพ์หรือบันทึกรายงานจากเบราว์เซอร์</li>
+    </ul>
+
+    <h3>Alerts</h3>
+    <p>หน้า Alerts แสดงรายการแจ้งเตือนพร้อม severity, patient, message, status และเวลา ผู้ใช้ที่มีสิทธิ์สามารถกรองตาม status/severity และจัดการ alert ตาม workflow ของระบบ</p>
+    <p>สถานะ alert ที่ระบบรองรับ ได้แก่ <code>open</code>, <code>acknowledged</code>, <code>escalated</code> และ <code>resolved</code></p>
+
+    <h3>Telemedicine</h3>
+    <p>หน้า Telemedicine ใช้สร้างและเข้าร่วมห้องปรึกษาทางไกลผ่าน WebRTC โดย Doctor และ Admin สามารถสร้าง consultation session ได้ ส่วน Patient เปิดห้องตาม session ที่ได้รับมอบหมาย</p>
+    <ol>
+      <li>เปิดเมนู Telemedicine</li>
+      <li>Doctor/Admin เลือกผู้ป่วย กำหนดหัวข้อและเวลา แล้วสร้าง session</li>
+      <li>ผู้เข้าร่วมคลิก Open Room</li>
+      <li>อนุญาตกล้องและไมโครโฟน</li>
+      <li>เริ่มวิดีโอคอลเมื่อทั้งสองฝ่ายอยู่ในห้องเดียวกัน</li>
+    </ol>
+    <div class="note">
+      <strong>หมายเหตุด้านเทคนิค</strong>
+      การทดสอบบน <code>localhost</code> สามารถใช้กล้อง/ไมโครโฟนได้ในเบราว์เซอร์สมัยใหม่ แต่การใช้งานจริงผ่านอินเทอร์เน็ตควรใช้ HTTPS และอาจต้องตั้งค่า TURN server เพิ่มเติม
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>10. AI Chat และ GraphRAG CDSS</h2>
+    <h3>AI Chat Widget</h3>
+    <p>AI Chat Widget แสดงหลัง login ทุกบทบาท ระบบจะค้นข้อมูล local จากฐานข้อมูล SyncCare ตามสิทธิ์ของผู้ใช้ก่อน เช่น Patient เห็นเฉพาะข้อมูลของตนเอง ส่วน Doctor/Nurse เห็นเฉพาะผู้ป่วยที่รับผิดชอบ หาก Admin อัปโหลดเอกสารไว้ ระบบสามารถใช้เอกสารที่ index แล้วมาช่วยตอบได้</p>
+
+    <h3>AI Knowledge สำหรับ Admin</h3>
+    <ol>
+      <li>เปิดเมนู <span class="pill">AI Knowledge</span></li>
+      <li>อัปโหลดเอกสาร PDF/TXT ที่ต้องการให้ระบบใช้ค้นหา</li>
+      <li>ตรวจสอบ status ว่า indexed แล้วหรือไม่</li>
+      <li>ตั้งค่า AI token, model และ local threshold ตามสภาพแวดล้อมที่ใช้ทดสอบ</li>
+    </ol>
+
+    <h3>GraphRAG CDSS</h3>
+    <p>หน้า GraphRAG CDSS ใช้สำหรับ Doctor, Nurse และ Admin เพื่อถามคำถามเชิงสนับสนุนการตัดสินใจ โดยเลือก mode, ระบุ patient code และพิมพ์คำถาม ระบบจะแสดง answer, confidence, safety notice และ evidence ที่เกี่ยวข้อง</p>
+    <ol>
+      <li>เปิดเมนู <span class="pill">GraphRAG CDSS</span></li>
+      <li>เลือก <span class="pill">GraphRAG/CDSS Mode</span> หรือ <span class="pill">Vanilla RAG Baseline</span></li>
+      <li>กรอก patient code เช่น <code>PT-2026-00125</code></li>
+      <li>พิมพ์คำถาม เช่น <code>Why is patient PT-2026-00125 high risk?</code></li>
+      <li>กด Query แล้วอ่านคำตอบพร้อมหลักฐานที่ระบบแสดง</li>
+    </ol>
+    <div class="warning">
+      <strong>ข้อจำกัดทางคลินิก</strong>
+      CDSS ต้องใช้เพื่อช่วยทบทวนข้อมูลเท่านั้น หาก evidence ไม่เพียงพอ ระบบควรแจ้งว่า insufficient evidence และผู้ใช้ต้องอาศัยดุลยพินิจของบุคลากรทางการแพทย์เสมอ
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>11. การดูแลข้อมูลและข้อควรระวัง</h2>
+    <ul>
+      <li>ไม่ควรใส่ข้อมูลลับทางการแพทย์ลงใน AI fallback ภายนอก หากยังไม่ได้ประเมิน privacy/compliance</li>
+      <li>ไม่ควร commit ไฟล์ <code>.env</code> หรือ token จริง เช่น database password, Neo4j password, Hugging Face token, Gemini key หรือ OpenAI key</li>
+      <li>การใช้งานจริงควรเพิ่ม HTTPS, policy สำหรับ audit log, key rotation, consent และการตรวจสอบความถูกต้องทางคลินิก</li>
+      <li>ข้อมูล vital signs ไม่ควรถูกแก้ไขหรือลบโดยตรง หากข้อมูลผิดให้ใช้ workflow mark invalid ตามที่ระบบรองรับ</li>
+      <li>ควร reset password และ deactivate account เมื่อผู้ใช้ไม่ควรเข้าระบบแล้ว</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>12. การแก้ปัญหาเบื้องต้น</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>อาการ</th>
+          <th>แนวทางตรวจสอบ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>เข้าเว็บไม่ได้</td>
+          <td>ตรวจว่า Apache ทำงานอยู่, URL คือ <code>http://localhost/SyncCare</code>, และโฟลเดอร์อยู่ใน <code>C:\xampp\htdocs\SyncCare</code></td>
+        </tr>
+        <tr>
+          <td>Login ไม่สำเร็จ</td>
+          <td>ตรวจ email/password, import seed data แล้วหรือไม่, และบัญชีไม่ถูก deactivate</td>
+        </tr>
+        <tr>
+          <td>Dashboard ไม่มีข้อมูล</td>
+          <td>ตรวจว่ามีผู้ป่วยและอุปกรณ์ถูก assign แล้ว, มีข้อมูล vital signs ในฐานข้อมูล, และ role มีสิทธิ์เห็นผู้ป่วยนั้น</td>
+        </tr>
+        <tr>
+          <td>Smart Watch ไม่ส่งข้อมูล</td>
+          <td>ตรวจ <code>X-DEVICE-KEY</code>, MAC address, server URL ใน firmware และ API <code>device_register.php</code>/<code>vitals_insert.php</code></td>
+        </tr>
+        <tr>
+          <td>Telemedicine ใช้กล้องไม่ได้</td>
+          <td>อนุญาต camera/microphone ในเบราว์เซอร์, ใช้ <code>localhost</code> หรือ HTTPS, และเข้าห้อง session เดียวกันทั้งสองฝ่าย</td>
+        </tr>
+        <tr>
+          <td>GraphRAG CDSS ไม่ตอบ</td>
+          <td>ตรวจว่า Neo4j และ FastAPI GraphRAG service ทำงานอยู่, ตั้งค่า endpoint ถูกต้อง และมี graph/evidence สำหรับ patient code ที่ถาม</td>
+        </tr>
+        <tr>
+          <td>AI Chat ไม่พบข้อมูล</td>
+          <td>ตรวจสิทธิ์ของผู้ใช้, ข้อมูลในฐานข้อมูล, เอกสารที่ upload/index แล้ว และค่า AI settings หากต้องใช้ fallback</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section">
+    <h2>ภาคผนวก: URL สำคัญ</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>หน้า/API</th>
+          <th>URL หรือไฟล์</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>หน้าเว็บหลัก</td>
+          <td><code>http://localhost/SyncCare</code></td>
+        </tr>
+        <tr>
+          <td>Login</td>
+          <td><code>public/pages/login.php</code></td>
+        </tr>
+        <tr>
+          <td>Dashboard router</td>
+          <td><code>dashboard.php</code></td>
+        </tr>
+        <tr>
+          <td>Device register API</td>
+          <td><code>api/device_register.php</code></td>
+        </tr>
+        <tr>
+          <td>Insert vitals API</td>
+          <td><code>api/vitals_insert.php</code></td>
+        </tr>
+        <tr>
+          <td>GraphRAG PHP adapter</td>
+          <td><code>api/graphrag_query.php</code></td>
+        </tr>
+        <tr>
+          <td>Audit log PDF export</td>
+          <td><code>api/audit_logs_export_pdf.php</code></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="footer-note">จบคู่มือการใช้งานระบบ SyncCare</p>
+  </section>
+</body>
+</html>

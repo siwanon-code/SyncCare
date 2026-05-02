@@ -1,0 +1,13 @@
+Options -Indexes
+DirectoryIndex public/pages/index.php
+
+RewriteEngine On
+RewriteBase /SyncCare/
+
+RewriteRule ^$ public/pages/index.php [L]
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteRule ^(.+\.php)$ public/pages/$1 [L,QSA]

@@ -1,0 +1,23 @@
+\section{Background and Related Work}
+
+\subsection{Retrieval-Augmented Generation}
+Retrieval-Augmented Generation (RAG) improves language model answers by providing retrieved context before generation \cite{lewis2020rag}. In a clinical setting, the retrieved context should be traceable and constrained.
+
+\subsection{Vanilla RAG Limitation}
+Vanilla RAG usually retrieves independent text chunks. It can miss structured relationships, temporal context, and clinical rule paths that are essential for explaining alerts.
+
+\subsection{Knowledge Graph}
+A knowledge graph represents entities and relationships as nodes and edges. In SyncCare, entities include patients, devices, vital signs, alerts, risk levels, clinical rules, and recommendations.
+
+\subsection{Neo4j}
+Neo4j is a graph database that supports Cypher queries and path traversal \cite{neo4jdocs}. It is suitable for relationship-centric retrieval.
+
+\subsection{GraphRAG}
+GraphRAG augments generation using graph neighborhoods, paths, and structured facts \cite{edge2024graphrag}. It is useful when evidence depends on relationships rather than isolated text.
+
+\subsection{Clinical Decision Support Systems}
+CDSS tools provide patient-specific assessments or recommendations to clinicians \cite{sim2001cdss}. In this project, the system provides decision support only and avoids definitive treatment orders.
+
+\subsection{Medical Ontology Concept}
+Future production versions can map diseases, symptoms, observations, and procedures to ontologies such as SNOMED CT or ICD-10 \cite{snomed}.
+

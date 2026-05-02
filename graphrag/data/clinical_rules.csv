@@ -1,0 +1,7 @@
+rule_id,condition_type,operator,threshold,severity,alert_type,recommendation
+RULE_HR_HIGH,heart_rate,>,120,high,tachycardia_alert,Review patient heart rate trend and consider clinical escalation if persistent.
+RULE_HR_LOW,heart_rate,<,50,medium,bradycardia_alert,Review patient symptoms and heart rate history.
+RULE_SPO2_LOW,spo2,<,90,critical,hypoxemia_alert,Escalate immediately for clinical assessment.
+RULE_TEMP_HIGH,temperature,>,38.0,medium,fever_alert,Assess fever symptoms and infection risk.
+RULE_FALL,fall_detected,==,true,critical,fall_emergency_alert,Check patient safety and contact caregiver or emergency team.
+
